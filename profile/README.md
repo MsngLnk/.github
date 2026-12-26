@@ -9,7 +9,7 @@
 
 ---
 
-## Missing Link — Agentic AI Engineering Portfolio
+## Missing Link — Agentic AI Engineering Applied Research
 
 Welcome to *Naliwanagan*, an open-source engineering lab dedicated to building production-grade autonomous AI systems. Every repository in this organization is part of my structured, hands-on journey to master Agentic AI Engineering—moving beyond fragile prompt wrappers to build deterministic, observable, and fault-tolerant software around non-deterministic models.
 
