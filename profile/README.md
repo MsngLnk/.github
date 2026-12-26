@@ -28,9 +28,10 @@ Raw model intelligence is only ~20% of a production agent; the remaining 80% is 
 ---
 
 ### 🚀 Project
-- **[Agentic Hybrid Multimodal RAG](https://github.com/MsngLnk/AI-ENG-P6) 🗂️**: Can **chunk 30 different file types**, implement **multiple chunking strategies, transcribe image, Hybrid[BM25 & RRF) + reranking, adaptive retrieval and parallel tool calling**. Compatible to cloud or self hosted environments (on development).
-- **[Read-Only Codebase & Schema Auditor](https://github.com/MsngLnk/AI-ENG-P2) 🔎**: A read-only codebase database schema auditor that uses parallel tool calling to read and analyse codebase and generate a report. Imposing a guardrails to track repeated actions, sandboxing, and redacting the model's environment and output.
-- **[Data Extractor](https://github.com/MsngLnk/AI-ENG-P1) 📕**: A self-correcting data extraction service that converts PDF invoices into validated PostgreSQL entries, using an LLM that acts through a sandboxed MCP server. Every generated query passes a deterministic sqlglot guardrail and a least-privilege database role, and failed queries are returned to the model with the database error so it can fix them.
+- **[Live RAG](https://github.com/MsngLnk/live-rag) 🗂️**: Real-time milliseconds & incremental chunk-level re-embedding and deduplication.
+- **[Hybrid Multimodal RAG](https://github.com/MsngLnk/Multi-Modal-RAG) 🗂️**: Can **chunk 30 different file types**, implement **multiple chunking strategies, transcribe image, Hybrid[BM25 & RRF) + reranking, adaptive retrieval and parallel tool calling**. Compatible to cloud or self hosted environments (on development).
+- **[Read-Only Codebase & Schema Auditor](https://github.com/MsngLnk/Read-Only-Codebase-and-Schema-Auditor) 🔎**: A read-only codebase database schema auditor that uses parallel tool calling to read and analyse codebase and generate a report. Imposing a guardrails to track repeated actions, sandboxing, and redacting the model's environment and output.
+- **[Data Extractor](https://github.com/MsngLnk/Data-Extractor-MCP) 📕**: A self-correcting data extraction service that converts PDF invoices into validated PostgreSQL entries, using an LLM that acts through a sandboxed MCP server. Every generated query passes a deterministic sqlglot guardrail and a least-privilege database role, and failed queries are returned to the model with the database error so it can fix them.
 
 ---
 
